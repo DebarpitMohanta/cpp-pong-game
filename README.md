@@ -1,23 +1,23 @@
 # 🏓 C++ Pong Game
 
-A classic Pong game developed in C++ demonstrating object-oriented programming principles, collision detection, keyboard controls, and real-time game mechanics.
+A classic Pong game developed in C++, showcasing object-oriented programming, collision detection, real-time gameplay, and keyboard input handling.
 
-## 📌 Features
+## ✨ Features
 
-- 🎮 Two-player Pong gameplay
-- ⚡ Smooth ball movement
-- 💥 Collision detection
-- 🏆 Score tracking
-- ⌨️ Keyboard controls
-- 🧱 Object-Oriented Design (Classes for Ball, Bat, and Game)
+- Two-player Pong gameplay
+- Smooth ball movement
+- Collision detection
+- Score tracking
+- Keyboard controls
+- Modular OOP design with separate classes for Ball, Bat, and Game
 
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
 - C++
 - Object-Oriented Programming (OOP)
 - Visual Studio / VS Code
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```
 Ball.cpp
@@ -28,24 +28,22 @@ Pong.cpp
 Fonts/
 ```
 
-## 🚀 How to Run
+## 🚀 Getting Started
 
-1. Clone the repository
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/DebarpitMohanta/cpp-pong-game.git
 ```
 
 2. Open the project in Visual Studio or VS Code.
+3. Build and run the application.
 
-3. Build and run the project.
-
-## 🎯 Concepts Demonstrated
+## 🎯 Key Concepts
 
 - Classes & Objects
 - Encapsulation
-- Header Files
-- Source File Separation
+- Header and Source File Organization
 - Collision Detection
 - Game Loop
 - Keyboard Input Handling
